@@ -48,3 +48,7 @@ LSOrbital <: AbstractOrbital
 * We have no way to represent scalar functions (i.e. spatial orbitals; e.g. `(n,ℓ,m)`). But we can't do that right now either, as `multiplicity(::Orbital) = 2*(2ℓ + 1)`, meaning they are implicitly representing functions in the spatial×spin space.
 * This loses the generic notion of "spin-orbitals", i.e. putting treating the spin space in a special way, which may have applications outside of atomic orbitals. But it feels like this is something that should be done with traits of some sort.
 * We could still maintain a generic "spin-orbital" type and just have e.g. `const JOrbital = SpinOrbital{JSubshell}`, so we could maybe avoid some code duplication.
+
+## `degeneracy` vs. `multiplicity`
+
+We currently use the `degeneracy` function to count how many orbitals correspond to an instance of `Orbital`/`RelativisticOrbital`. Should this be changed to the `multiplicity`, since "degeneracy" implies equal energies?
