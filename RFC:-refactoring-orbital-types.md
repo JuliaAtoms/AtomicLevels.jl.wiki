@@ -1,10 +1,11 @@
 Terminology / principles behind the naming scheme:
 
-* An "orbital" refers to a specific single-particle state. E.g. `(n=1, ℓ='s', mℓ=0, ms=1/2)` or `(n=:a, κ='p_3/2', m=-3/2)`.
+* An "orbital" refers to a specific single-particle state (within some symmetry group). E.g. `(n=1, ℓ='s', mℓ=0, ms=1/2)` or `(n=:a, κ='p_3/2', m=-3/2)`.
 * Groups of orbitals are referred to as subshells. In the case where we're using angular momenum quantum numbers to label them, it is usually the `m` quantum numbers that are not specified. E.g.
   - `(n=2, ℓ='p')` refers to all six possible orbitals with those quantum numbers (`mℓ=(-1,0,1) × ms=(-1/2, 1/2)`).
   - `(n=:a, κ='p_1/2')` refers to the two possible orbitals where `m = (-1/2, 1/2)`.
-* Saying "relativistic" or "non-relativistic" is nor really that meaningful. You can always rotate between the two bases with Clebch-Gordan coefficients. Also, physically, you may want to use "relativistic" orbitals in non-relativitic theory (spin-orbit coupling) or "non-relativistic" orbitals in relativistic theory (figuring out dominant LS-coupled CSF for of a jj-coupled state).
+* Saying "relativistic" or "non-relativistic" is not really that meaningful. You can always rotate between the two bases with Clebch-Gordan coefficients. Also, physically, you may want to use "relativistic" orbitals in non-relativitic theory (spin-orbit coupling) or "non-relativistic" orbitals in relativistic theory (figuring out dominant LS-coupled CSF for of a jj-coupled state).
+* The purpose of the orbital types is to provide a _labelling scheme_ for a particular symmetry group or some other classification system.
 
 ## Abstract types
 
